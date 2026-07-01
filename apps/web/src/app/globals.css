@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+@theme {
+  /* 野外作业专用色板 — 高对比度 */
+  --color-bg-base: #0a0a0a;
+  --color-bg-card: #1a1a1a;
+  --color-bg-elevated: #262626;
+  --color-text-primary: #ffffff;
+  --color-text-secondary: #a3a3a3;
+  --color-text-muted: #737373;
+
+  /* 状态色 — 饱和度高，户外强光下清晰 */
+  --color-status-red: #ef4444;
+  --color-status-yellow: #eab308;
+  --color-status-green: #22c55e;
+  --color-status-blue: #3b82f6;
+
+  /* 字号尺度 — 关键数字大 */
+  --font-size-display: 4rem;       /* 64pt — 当前水位 */
+  --font-size-title: 1.5rem;       /* 24pt — 状态标题 */
+  --font-size-body: 1.125rem;      /* 18pt — 按钮文字 */
+  --font-size-caption: 1rem;       /* 16pt — 最小正文 */
+}
+
+* {
+  -webkit-tap-highlight-color: transparent;
+}
+
+html, body {
+  background: var(--color-bg-base);
+  color: var(--color-text-primary);
+  font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", "Microsoft YaHei", sans-serif;
+  -webkit-font-smoothing: antialiased;
+  overscroll-behavior: none;
+}
+
+/* 触摸按钮最小尺寸 56pt（防误触） */
+button, [role="button"] {
+  min-height: 56px;
+  touch-action: manipulation;
+}
+
+/* 防止 iOS Safari 缩放 */
+input, textarea {
+  font-size: 16px;
+}
